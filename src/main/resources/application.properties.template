@@ -1,0 +1,19 @@
+spring.application.name=marvel-api
+
+#configuracion api
+marvel.api.public-key=TU_KEY
+marvel.api.private-key=TU_KEY
+marvel.api.url=https://gateway.marvel.com/v1/public/
+
+
+#configuracion h2
+spring.h2.console.enabled=true
+#conexion a bd h2
+spring.datasource.url=jdbc:h2:mem:marveldb
+spring.datasource.driverClassName=org.h2.Driver
+spring.datasource.username=TU_USUARIO
+spring.datasource.password=TU_CONTRASEÑA
+
+
+#JPA - base de datos a H2
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect

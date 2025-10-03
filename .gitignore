@@ -1,0 +1,13 @@
+# Archivos de build y artefactos compilados
+/target/
+*.jar
+*.war
+
+# Archivos de log
+*.log
+
+# Archivos de configuración del IDE (IntelliJ)
+.idea/
+*.iml
+
+/src/main/resources/application.properties
